@@ -287,7 +287,7 @@ const WEB_WHITELIST = new Set([
   "http://localhost:8081",
   "http://localhost:8082",
   "http://localhost:8083",
-  "[https://junorn1978.github.io](https://junorn1978.github.io)",
+  "https://junorn1978.github.io",
 ]);
 
 function parseIds(envName) {
